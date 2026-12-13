@@ -1,0 +1,230 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071d46;
+    color: white;
+    padding: 20px;
+}
+
+/* Main Container */
+
+.con {
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 20px;
+
+    background: linear-gradient(
+        135deg,
+        #172e59,
+        #071d46
+    );
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+/* Navigation Bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0 30px;
+    border-bottom: 1px solid #526789;
+}
+
+.logo{
+    font-size: 25px;
+    color: white;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar  a {
+    text-decoration: none;
+    color: #55d9f5;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: white;
+}
+
+/* Home Section */
+
+.hero {
+    text-align: center;
+    padding: 55px 10px 25px;
+}
+
+.profile{
+    width: 240px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #55e0f5;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Explore Button */
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #32c8e9;
+    color: white;
+    padding: 18px 25px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #149fce;
+    transform: scale(1.05);
+}
+/* Projects Section */
+
+.project {
+    margin-top: 15px;
+    padding: 40px 0 15px;
+    border-top: 1px solid #526789;
+    text-align: center;
+}
+
+.project h2 {
+    font-size: 28px;
+    color: white;
+    margin-bottom: 25px;
+}
+
+/* Project Cards */
+
+.container {
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    flex-direction: row;
+    width: 100%;
+}
+
+.card {
+    flex: 1;
+    text-align: left;
+    padding: 25px 20px;
+    min-width: 0;
+    background: rgba(120, 170, 220, 0.35);
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: rgba(100, 170, 230, 0.5);
+}
+
+.card span {
+    font-size: 25px;
+    font-weight: bold;
+    color: #55d9f5;
+}
+
+.card h3 {
+    font-size: 23px;
+    color: white;
+    margin-top: 20px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #d2e4f5;
+    font-size: 18px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px 0 5px;
+    color: #c9d8ed;
+    font-size: 18px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .profile-img {
+        width: 200px;
+        height: 180px;
+    }
+
+    .project-container {
+        flex-direction: column;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+
+    .projects h2 {
+        font-size: 24px;
+    }
+}
